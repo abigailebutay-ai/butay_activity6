@@ -1,0 +1,20 @@
+# Normalize line endings for text files
+* text=auto
+
+# Force LF endings for scripts and config files
+*.sh text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.dart text eol=lf
+*.json text eol=lf
+
+# Treat binary files correctly
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.mp3 binary
+*.wav binary
+*.ico binary
+*.ttf binary
+*.otf binary
